@@ -1,0 +1,23 @@
+{
+  "name": "twg-ceo-hospital-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "typescript": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "lucide-react": "latest",
+    "recharts": "latest",
+    "axios": "^1.7.9",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {}
+}
