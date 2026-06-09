@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600">
+<style>text{font-family:Arial,sans-serif}.h{font-size:24px;font-weight:bold}.b{font-size:17px}.small{font-size:14px}</style>
+<rect width="1600" height="600" fill="#f6f9fc"/>
+<text x="50" y="55" class="h" fill="#0f172a">SHPT → TWG Enterprise Migration Architecture</text>
+<rect x="60" y="120" rx="20" ry="20" width="300" height="330" fill="#f0fdf4" stroke="#15803d" stroke-width="4"/>
+<text x="85" y="165" class="h" fill="#15803d">Production SHPT</text>
+<text x="85" y="210" class="b" fill="#334155">SHPT_PhongKham</text><text x="85" y="240" class="b" fill="#334155">SHPT_DanhMuc</text><text x="85" y="270" class="b" fill="#334155">SHPT_KeToan</text><text x="85" y="300" class="b" fill="#334155">SHPT_NoiTru</text><text x="85" y="330" class="b" fill="#334155">SHPT_NhanSu</text><text x="85" y="380" class="small" fill="#dc2626">Read-only, không ghi SHPT</text>
+<rect x="470" y="100" rx="20" ry="20" width="410" height="380" fill="#eff6ff" stroke="#2563eb" stroke-width="4"/>
+<text x="500" y="145" class="h" fill="#2563eb">DEV Server</text>
+<text x="500" y="195" class="b" fill="#334155">TWG_Staging</text><text x="500" y="225" class="b" fill="#334155">TWG_Warehouses_Dev</text><text x="500" y="255" class="b" fill="#334155">Validation Objects</text><text x="500" y="285" class="b" fill="#334155">ASP.NET Core API Dev</text><text x="500" y="315" class="b" fill="#334155">React CEO Dashboard Dev</text>
+<rect x="990" y="120" rx="20" ry="20" width="320" height="330" fill="#f0fdf4" stroke="#15803d" stroke-width="4"/>
+<text x="1015" y="165" class="h" fill="#15803d">Production Analytics</text>
+<text x="1015" y="210" class="b" fill="#334155">TWG_Warehouses_Prod</text><text x="1015" y="240" class="b" fill="#334155">API Production</text><text x="1015" y="270" class="b" fill="#334155">CEO Dashboard Prod</text><text x="1015" y="300" class="b" fill="#334155">Power BI Reports</text>
+<rect x="1390" y="170" rx="20" ry="20" width="170" height="210" fill="#f8fafc" stroke="#475569" stroke-width="4"/>
+<text x="1415" y="215" class="h" fill="#475569">End Users</text><text x="1415" y="260" class="b" fill="#334155">CEO</text><text x="1415" y="290" class="b" fill="#334155">Kế toán</text><text x="1415" y="320" class="b" fill="#334155">KHTH / IT</text>
+<line x1="360" y1="280" x2="470" y2="280" stroke="#15803d" stroke-width="5" marker-end="url(#a)"/><line x1="880" y1="280" x2="990" y2="280" stroke="#15803d" stroke-width="5"/><line x1="1310" y1="280" x2="1390" y2="280" stroke="#475569" stroke-width="5"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker></defs>
+</svg>

@@ -1,0 +1,12 @@
+TWG_SHPT_Migration_Assessment_Full_Package_v6
+
+Required updates identified:
+1. Viet hoa toan bo PowerPoint, diagram va tai lieu.
+2. Thay AHSoft bang SHPT trong tat ca diagram.
+3. Tang do phan giai hinh anh (1920x1080 tro len).
+4. Sua diagram TWG_Warehouses:
+   - Khong de mui ten cat qua cac khoi.
+   - Hien thi day du noi dung Nguon SHPT va Master.
+   - Bo sung quan he Patient -> Encounter -> ServiceOrder -> Billing.
+5. Bo sung slide 'SHPT can ho tro' va 'Kho khan migration'.
+6. Dong bo source code index voi Database/Backend/Frontend.
